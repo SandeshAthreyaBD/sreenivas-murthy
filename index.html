@@ -10,11 +10,11 @@
 <meta property="og:image" content="assets/share.jpg">
 <!-- Draft for review: delete the next line at launch so Google can list the site -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0a1838">
+<meta name="theme-color" content="#091a32">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23c4281c'/%3E%3Ccircle cx='16' cy='16' r='12' fill='%23e3c9a0'/%3E%3Ccircle cx='16' cy='16' r='5.5' fill='%23171315'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Kannada:wdth,wght@75..125,300..800&family=Anek+Latin:wdth,wght@75..125,300..800&family=Tiro+Kannada:ital@0;1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Kannada:wdth,wght@75..100,400..700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
 <link rel="preload" as="image" href="assets/hero.webp">
 <link rel="stylesheet" href="css/style.css">
 <script>document.documentElement.classList.add('js')</script>
@@ -23,38 +23,42 @@
 <a class="skip" href="#about">Skip to content</a>
 
 <header class="bar" id="bar">
-  <a class="bar-name" href="#top">P. Sreenivas Murthy</a>
-  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" aria-label="Main">
-    <a href="#about">About</a>
-    <a href="#instruments">Instruments</a>
-    <a href="#teaching">Teaching</a>
-    <a href="#work">Work</a>
-    <a href="#honours">Honours</a>
-    <a href="#watch">Watch</a>
-    <a href="#gallery">Gallery</a>
-    <a class="nav-cta" href="#learn">Learn with him</a>
-  </nav>
+  <div class="bar-in">
+    <a class="brand" href="#top"><svg viewBox="0 0 56 37" aria-hidden="true"><path d="M9 5C22 1 36 1 48 5C54 8 54 26 48 30C36 35 22 35 9 32"/><ellipse cx="9" cy="18.500" rx="7" ry="13.500"/><path d="M14 9L23 34L32 2L41 32.500L51 9M14 28L23 2.500L32 34L41 3.500L51 28"/><ellipse class="eye" cx="8.500" cy="18.500" rx="3" ry="6"/></svg>A Life in Rhythm</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">His story</a>
+      <a href="#watch">Performances</a>
+      <a href="#instruments">Instruments</a>
+      <a href="#work">Work</a>
+      <a href="#gallery">Archive</a>
+      <a class="nav-cta" href="#learn">Learn with him</a>
+    </nav>
+  </div>
 </header>
 
 <main id="top">
 
 <!-- Opening -->
 <section class="hero" aria-label="Introduction">
-  <div class="stage" id="stage">
-    <img src="assets/hero.webp" width="1600" height="1066" alt="Vidwan P. Sreenivas Murthy on stage in a blue silk kurta, playing a mridangam covered in blue velvet" fetchpriority="high">
-    <svg class="ripples" id="ripples" viewBox="0 0 1600 1066" aria-hidden="true"></svg>
-  </div>
-  <p class="opening" id="opening" aria-hidden="true"><span>tha</span><span>dhi</span><span>thom</span><span>nam</span></p>
-  <div class="hero-text">
-    <h1><span class="h-pre">Vidwan P.</span> <span class="h-line">Sreenivas</span> <span class="h-line">Murthy</span></h1>
-    <p class="hero-kn" lang="kn">ವಿದ್ವಾನ್ ಪಿ. ಶ್ರೀನಿವಾಸ ಮೂರ್ತಿ</p>
-    <p class="hero-role">Mridangam artist and guru, Bengaluru</p>
+  <div class="scene">
+    <div class="stage" id="stage">
+      <svg class="mandala" id="mandala" viewBox="0 0 1600 1066" aria-hidden="true"></svg>
+      <img src="assets/hero.webp" width="1600" height="1066" alt="Vidwan P. Sreenivas Murthy on stage in a blue silk kurta, playing a mridangam covered in blue velvet" fetchpriority="high">
+      <svg class="ripples" id="ripples" viewBox="0 0 1600 1066" aria-hidden="true"></svg>
+    </div>
+    <p class="opening" id="opening" aria-hidden="true"><span>tha</span><span>dhi</span><span>thom</span><span>nam</span></p>
+    <div class="hero-text">
+      <h1><span class="h-pre">Vidwan</span> <span class="h-line">P. Sreenivas</span> <span class="h-line h-gold">Murthy</span></h1>
+      <p class="hero-kn" lang="kn">ವಿದ್ವಾನ್ ಪಿ. ಶ್ರೀನಿವಾಸ ಮೂರ್ತಿ</p>
+      <p class="hero-role">Mridangam artist and guru, Bengaluru</p>
+      <p class="hero-act"><a class="cta" id="heroSolo" href="#watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2l16 10L5 22z"/></svg><b>Watch his solo</b><span>3 min</span></a></p>
+    </div>
   </div>
 </section>
 
 <!-- About -->
-<section class="about" id="about">
+<section class="about edge" id="about">
   <div class="wrap">
     <h2 class="visually-hidden">About</h2>
     <p class="statement" id="statement">Sreenivas Murthy plays the mridangam, and he teaches it. For more than thirty-six years he has given himself to Carnatic percussion: on the concert stage, in the classroom, and in patient research into how a clay pot finds its pitch.</p>

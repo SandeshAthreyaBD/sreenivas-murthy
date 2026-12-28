@@ -64,6 +64,14 @@ function ripple(strength = 1) {
     a.onfinish = () => g.remove();
   }
 }
+/* the ring behind him: a drumhead's rim, drawn as temple ornament */
+{
+  const ring = (r, x = '') => `<circle r="${r}" ${x}/>`, turn = (n, f) => Array.from({ length: n }, (_, i) => `<g transform="rotate(${i * 360 / n})">${f}</g>`).join('');
+  $('#mandala').innerHTML = `<g transform="translate(773 524)"><g class="wheel">${ring(474)}${ring(485)}${ring(498, 'stroke-dasharray="3 6"')}
+    ${turn(60, '<path d="M-31 -502C-24 -530 -12 -546 0 -552C12 -546 24 -530 31 -502"/>')}${ring(562, 'stroke-dasharray="17 7"')}
+    ${turn(60, '<circle cy="-576" r="4"/>')}${ring(590, 'stroke-dasharray="3 6"')}
+    ${turn(60, '<path d="M-32 -596C-14 -606 -5 -630 0 -655C5 -630 14 -606 32 -596"/>')}${ring(664)}${ring(682)}${ring(725, 'stroke-dasharray="2 9"')}</g></g>`;
+}
 const hero = $('.hero'), opening = $$('#opening span');
 if (calm) hero.classList.add('lit', 'done');
 else {
@@ -205,6 +213,8 @@ function cue(i, play) {
 $$('button', prog).forEach((b, i) => b.onclick = () => { cue(i, true); if (innerWidth < 900) screen.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); });
 cue(0, false);
 
+$('#heroSolo').onclick = e => { e.preventDefault(); cue(0, true); screen.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); };
+
 /* ---------- honours: the list drives the photograph ---------- */
 const hPics = $('#honPics'), hList = $('#honList');
 hPics.innerHTML = HONOURS.map(h => `<img src="assets/${h[3]}.webp" alt="${h[1]}, ${h[0]}" loading="lazy">`).join('');
@@ -253,9 +263,9 @@ let y = scrollY, run = false;
 const prgs = (el, a, b) => { const r = el.getBoundingClientRect(); return clamp((innerHeight * a - r.top) / (r.height + innerHeight * (a - b))); };
 function frame(once) {
   y += (scrollY - y) * (calm ? 1 : .14);
-  bar.classList.toggle('solid', scrollY > innerHeight * .55);
+  bar.classList.toggle('solid', scrollY > 24);
   if (!calm) {
-    if (y < innerHeight * 1.2) { stage.style.setProperty('--py', y * .16 + 'px'); hero.style.setProperty('--fade', clamp(1 - y / (innerHeight * .85))); }
+    if (y < innerHeight * 1.2) { stage.style.setProperty('--py', y * .16 + 'px'); hero.style.setProperty('--fade', clamp(1.25 - y / (innerHeight * .8))); hero.style.setProperty('--turn', y * .02 + 'deg'); }
     const p = prgs(st, .82, .5) * (words.length + 4); words.forEach((w, i) => { w.style.opacity = .16 + .84 * clamp(p - i); });
     covers.style.setProperty('--fan', prgs(covers, .95, .5));
     const rp = prgs($('#potFig'), .85, .55); rings.forEach((r, i) => { r.style.strokeDashoffset = r.getTotalLength() * (1 - clamp(rp * 4 - i)); });
