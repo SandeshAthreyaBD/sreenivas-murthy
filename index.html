@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Kannada:wdth,wght@75..100,400..700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
 <link rel="preload" as="image" href="assets/hero.webp">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=13">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -24,14 +24,14 @@
 
 <header class="bar" id="bar">
   <div class="bar-in">
-    <a class="brand" href="#top"><svg viewBox="0 0 56 37" aria-hidden="true"><path d="M9 5C22 1 36 1 48 5C54 8 54 26 48 30C36 35 22 35 9 32"/><ellipse cx="9" cy="18.500" rx="7" ry="13.500"/><path d="M14 9L23 34L32 2L41 32.500L51 9M14 28L23 2.500L32 34L41 3.500L51 28"/><ellipse class="eye" cx="8.500" cy="18.500" rx="3" ry="6"/></svg>A Life in Rhythm</a>
+    <a class="brand" href="#top" aria-label="PSM, back to the top"><svg viewBox="0 0 56 37" aria-hidden="true"><path d="M9 5C22 1 36 1 48 5C54 8 54 26 48 30C36 35 22 35 9 32"/><ellipse cx="9" cy="18.500" rx="7" ry="13.500"/><path d="M14 9L23 34L32 2L41 32.500L51 9M14 28L23 2.500L32 34L41 3.500L51 28"/><ellipse class="eye" cx="8.500" cy="18.500" rx="3" ry="6"/></svg>PSM</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main">
       <a href="#about">His story</a>
       <a href="#watch">Performances</a>
       <a href="#instruments">Instruments</a>
       <a href="#work">Work</a>
-      <a href="#gallery">Archive</a>
+      <a href="#years">Archive</a>
       <a class="nav-cta" href="#learn">Learn with him</a>
     </nav>
   </div>
@@ -44,6 +44,7 @@
   <div class="scene">
     <div class="stage" id="stage">
       <svg class="mandala" id="mandala" viewBox="0 0 1600 1066" aria-hidden="true"></svg>
+      <div class="shape" aria-hidden="true"></div>
       <img src="assets/hero.webp" width="1600" height="1066" alt="Vidwan P. Sreenivas Murthy on stage in a blue silk kurta, playing a mridangam covered in blue velvet" fetchpriority="high">
       <svg class="ripples" id="ripples" viewBox="0 0 1600 1066" aria-hidden="true"></svg>
     </div>
@@ -57,101 +58,248 @@
   </div>
 </section>
 
-<!-- About -->
-<section class="about edge" id="about">
+<!-- His story -->
+<section class="about" id="about" data-nav="#about">
   <div class="wrap">
-    <h2 class="visually-hidden">About</h2>
-    <p class="statement" id="statement">Sreenivas Murthy plays the mridangam, and he teaches it. For more than thirty-six years he has given himself to Carnatic percussion: on the concert stage, in the classroom, and in patient research into how a clay pot finds its pitch.</p>
-
     <div class="about-grid">
-      <img class="studio" src="assets/studio.webp" width="1100" height="1398" loading="lazy" alt="Studio portrait of Vidwan P. Sreenivas Murthy in orange silk, seated with a mridangam covered in purple velvet">
+      <figure class="arch"><img src="assets/story.webp" width="1100" height="1375" loading="lazy" alt="Vidwan P. Sreenivas Murthy playing a mridangam covered in purple velvet at a concert"><figcaption>In concert, Bengaluru, 2017</figcaption></figure>
       <div>
+        <p class="over">His story</p>
+        <h2>A life devoted to <em>Carnatic percussion</em></h2>
         <div class="prose">
-          <p>He was born in Doddaballapura in 1966 and began as a singer, taught by his mother. At school he took to the drum set. The mridangam came next, and it stayed.</p>
-          <p>He also trained for four years as a tool and die maker and took his diploma in 1987. When he later set out to improve the ghatam, he came to it as someone who knew how things are made.</p>
-          <p>In 1994 he placed third in Karnataka in the state board’s Vidwath examination in mridangam. He has examined other percussionists for the same board since 2000.</p>
-          <p>An accompanist who knows the song from the inside knows when to speak and when to leave room. He went on learning vocal music from Vidwan N. S. Raman, absorbing the compositions of the Trinity and the songs of the Haridasas.</p>
-          <p>He served the Bangalore Gayana Samaja as joint secretary for four years. Today he teaches percussion at the Jnanodaya institutions of the Sringeri Sharada Peetham in Bengaluru, and at Gurusmruthi Kala Kendra, the school he runs with his wife, the violinist Vidushi Savithri Sreenivas.</p>
+          <p>Vidwan P. Sreenivas Murthy is a mridangam artist and a teacher by profession. For more than thirty-six years, he has dedicated himself to Carnatic percussion as a performer, an educator and a researcher on the ghatam.</p>
+          <p>Born in Doddaballapura in 1966, he received his first lessons in vocal music from his mother, Smt. Suvarnamma. He played the drum set during his school years before taking up the mridangam, which became his principal instrument.</p>
+          <p>He also completed a four-year diploma in tool and die making in 1987. This technical training later supported his research into the construction of the ghatam.</p>
+          <p>In 1994, he secured third place in Karnataka in the state board’s Vidwath examination in mridangam. He has served the same board as an examiner in percussion since 2000.</p>
+          <p>He continued his vocal studies under Vidwan N. S. Raman, learning the compositions of the Trinity and of the Haridasas. This grounding in vocal music informs his work as an accompanist.</p>
+          <p>He served as joint secretary of the Bangalore Gayana Samaja for four years. At present, he teaches percussion at the Jnanodaya institutions of the Sringeri Sharada Peetham in Bengaluru and at Gurusmruthi Kala Kendra, which he directs together with his wife, the violinist Vidushi Savithri Sreenivas.</p>
         </div>
         <dl class="facts">
           <div><dt>Grade</dt><dd>B-High, All India Radio</dd></div>
           <div><dt>Title</dt><dd>Naada Laya Praveena, from Naadabindu Kala Kendra</dd></div>
-          <div><dt>Plays and teaches</dt><dd>Mridangam, ghatam, khanjira, morsing, pakhawaj and konnakol</dd></div>
+          <div><dt>Instruments</dt><dd>Mridangam, ghatam, khanjira, morsing, pakhawaj and konnakol</dd></div>
           <div><dt>Fellowship</dt><dd>Junior Fellowship, Ministry of Culture, Government of India</dd></div>
         </dl>
       </div>
     </div>
-
     <figure class="hand" id="hand">
       <img src="assets/hand.webp" loading="lazy" alt="In his own handwriting, in Kannada: Viveka, wisdom, is my first guru">
-      <figcaption><b>“Wisdom is my first guru.”</b> <span>From a page he wrote about himself. To him, Guru Smruthi, the name of his school, means the remembrance of wisdom.</span></figcaption>
+      <figcaption><b>“Wisdom is my first guru.”</b> <span>From his handwritten autobiographical note. He interprets Guru Smruthi, the name of his school, as the remembrance of wisdom.</span></figcaption>
     </figure>
+  </div>
+</section>
 
+<!-- His gurus -->
+<section class="lineage sand" id="gurus" data-nav="#about">
+  <div class="wrap">
+    <p class="over">His gurus</p>
+    <h2>Training <em>and lineage</em></h2>
     <div class="gurus">
-      <h2>His gurus</h2>
-      <ul>
-        <li><b>Smt. Suvarnamma</b><span>His mother and first teacher, vocal</span></li>
-        <li><b>Vidwan N. S. Raman</b><span>Vocal</span></li>
-        <li><b>Vidwan M. Vasudeva Rao</b><span>Mridangam</span></li>
-        <li><b>Vidwan A. V. Anand</b><span>Mridangam</span></li>
-        <li><b>Vidwan Anoor Ananthakrishna Sharma</b><span>Mridangam</span></li>
-      </ul>
-      <figure>
-        <img src="assets/mvr.webp" width="900" height="909" loading="lazy" alt="Vidwan M. Vasudeva Rao playing the mridangam">
-        <blockquote>“I’m proud he is one among my best disciples.”</blockquote>
-        <figcaption>Vidwan M. Vasudeva Rao</figcaption>
-      </figure>
+      <div>
+        <h3>Vocal music</h3>
+        <ul>
+          <li><b>Smt. Suvarnamma</b><span>His mother and first teacher</span></li>
+          <li><b>Vidwan N. S. Raman</b></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Mridangam</h3>
+        <ul>
+          <li><b>Vidwan M. Vasudeva Rao</b></li>
+          <li><b>Vidwan A. V. Anand</b></li>
+          <li><b>Vidwan Anoor Ananthakrishna Sharma</b></li>
+        </ul>
+      </div>
     </div>
+    <figure class="praise">
+      <img src="assets/mvr-small.webp" width="320" height="320" loading="lazy" alt="Vidwan M. Vasudeva Rao">
+      <div><blockquote>“I’m proud he is one among my best disciples.”</blockquote>
+      <figcaption>Vidwan M. Vasudeva Rao</figcaption></div>
+    </figure>
   </div>
 </section>
 
 <!-- On stage -->
-<section class="road edge" id="road" aria-labelledby="roadH">
+<section class="road" id="road" data-nav="#watch" aria-labelledby="roadH">
   <img class="road-img" src="assets/dallas.webp" width="2000" height="1660" loading="lazy" alt="Vidwan P. Sreenivas Murthy in a green kurta, listening closely as he plays a mridangam covered in red velvet">
   <div class="wrap">
-    <h2 id="roadH">From Basavanagudi to Dallas</h2>
-    <p>He has kept time for singers, violinists, flautists and veena players for more than thirty-six years, in Bengaluru’s sabhas and temples and on stages in the United States, Malaysia and Singapore.</p>
+    <p class="over">On stage</p>
+    <h2 id="roadH">From Basavanagudi <em>to Dallas</em></h2>
+    <p>For more than thirty-six years, he has accompanied vocalists, violinists, flautists and veena artists at sabhas and temples in Bengaluru, and at concerts in the United States, Malaysia and Singapore.</p>
     <p class="small">In concert with Suswara Academy of Music, Dallas, May 2019.</p>
   </div>
 </section>
 
-<!-- Instruments -->
-<section class="instruments edge" id="instruments">
+<!-- Watch -->
+<section class="watch" id="watch" data-nav="#watch">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Six voices, one tala</h2>
-      <p>Laya Sourabha is the percussion ensemble he founded and directs. Bring the instruments in one at a time and hear how they share a cycle of Adi tala.</p>
+      <p class="over">Performances</p>
+      <h2>Concerts <em>and recordings</em></h2>
+      <p>A selection of recordings, including an excerpt from a 2014 percussion solo, performances by the Laya Sourabha ensemble under his direction, and a lecture demonstration on the teaching of percussion.</p>
     </div>
+    <div class="cinema">
+      <div class="screen" id="screen"></div>
+      <ul class="programme" id="programme"></ul>
+    </div>
+    <p class="small"><a href="https://www.youtube.com/channel/UCAx8AhwxcWqPXi6u-oD_Z7A">View all recordings on the Laya Sourabha YouTube channel</a></p>
+  </div>
+</section>
 
-    <ul class="players" id="players"></ul>
+<!-- Instruments -->
+<section class="instruments sand" id="instruments" data-nav="#instruments">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="over">Percussion training</p>
+      <h2>Many instruments, <em>one teacher</em></h2>
+      <p>Vidwan Sreenivas Murthy trains his students in a range of percussion instruments, and in konnakol, the art of vocal percussion. These come together in Laya Sourabha, the percussion ensemble he founded and directs.</p>
+    </div>
+    <ul class="kit">
+      <li><img src="assets/i-mridangam.webp?v=3" width="1200" height="900" loading="lazy" alt="A mridangam, with the black tuning patch on its right head facing forward"><h3>Mridangam</h3><p>The principal percussion instrument of Carnatic music</p></li>
+      <li><img src="assets/i-ghatam.webp?v=2" width="1200" height="900" loading="lazy" alt="A ghatam, a round clay pot with a narrow mouth"><h3>Ghatam</h3><p>Clay pot played with the fingers and palms</p></li>
+      <li><img src="assets/i-khanjira.webp?v=2" width="1200" height="900" loading="lazy" alt="A khanjira, a small frame drum with a lizard-skin head"><h3>Khanjira</h3><p>Small frame drum with a variable pitch</p></li>
+      <li><img src="assets/i-morsing.webp?v=2" width="1200" height="900" loading="lazy" alt="A morsing, an iron jaw harp"><h3>Morsing</h3><p>Iron jaw harp, shaped by the mouth</p></li>
+      <li><img src="assets/i-pakhawaj.webp?v=3" width="1200" height="900" loading="lazy" alt="A pakhawaj of the Odissi form, with wooden tuning blocks and the black tuning patch on its right head"><h3>Pakhawaj</h3><p>Barrel drum of the North Indian dhrupad tradition</p></li>
+      <li><img src="assets/i-konnakol.webp?v=2" width="1200" height="900" loading="lazy" alt="A vocal microphone, representing konnakol"><h3>Konnakol</h3><p>The art of vocal percussion</p></li>
+    </ul>
+    <p class="actions"><a class="btn" href="https://www.youtube.com/channel/UCAx8AhwxcWqPXi6u-oD_Z7A">Watch Laya Sourabha on YouTube</a></p>
+  </div>
+</section>
 
-    <div class="tala">
-      <button class="play" id="talaPlay" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4l13 8-13 8z"/><path class="i-stop" d="M6 5h12v14H6z"/></svg><span>Start the tala</span></button>
-      <ol class="beats" id="beats" aria-label="Adi tala, eight beats">
-        <li>Clap</li><li>Little</li><li>Ring</li><li>Middle</li><li>Clap</li><li>Wave</li><li>Clap</li><li>Wave</li>
+<!-- Work -->
+<div class="work" id="work">
+
+    <section class="book-sec" data-nav="#work"><div class="wrap book">
+      <div class="covers" id="covers">
+        <img class="kn" src="assets/book-kn.webp" width="141" height="200" loading="lazy" alt="Cover of the Kannada edition of Laya Sourabha">
+        <img class="en" src="assets/book-en.webp" width="575" height="744" loading="lazy" alt="Cover of the English edition of Laya Sourabha, showing Nandi playing the mridangam with five students seated around">
+      </div>
+      <div>
+        <p class="over">The textbook</p>
+        <h2>Laya <em>Sourabha</em></h2>
+        <p>Laya Sourabha is his textbook on the mridangam. First published in 2014 in English and Kannada, it guides students from the fundamental strokes through the K.S.E.E.B. percussion syllabus. Since 2020, both editions have been available free of charge through Sangeeta Bharati.</p>
+        <p class="actions"><a class="btn" href="https://sangeetabharati.org/download/laya-sourabha-english/">Download in English</a><a class="btn alt" href="https://sangeetabharati.org/download/laya-sourabha-kannada/">Download in Kannada</a></p>
+      </div>
+    </div></section>
+
+    <section class="sand" data-nav="#work"><div class="wrap research">
+      <div>
+        <p class="over">Research, 2004 to 2006</p>
+        <h2>Improving <em>the ghatam</em></h2>
+        <p>The ghatam is made of fired clay. It is fragile, sensitive to changes in weather, and varies from one instrument to the next. Under a Junior Fellowship from the Ministry of Culture, he studied its construction from 2004 to 2006, with the aim of making the instrument more consistent and reliable.</p>
+      </div>
+      <img class="pot" src="assets/ghatam.webp" width="772" height="857" loading="lazy" alt="A ghatam, a round clay pot with a narrow mouth">
+      <ul class="aims">
+        <li><b>Tone</b> of clear and even quality</li>
+        <li><b>Stability</b> in performance</li>
+        <li><b>Weather</b> resistance</li>
+        <li><b>Shape and shruti</b> consistent across instruments</li>
+      </ul>
+    </div></section>
+
+    <section class="album" data-nav="#work"><div class="wrap">
+      <p class="album-kn" lang="kn" aria-hidden="true">ಲಂಬೋದರಾಯ ನಮಸ್ತೇ</p>
+      <div>
+        <p class="over">The album</p>
+        <h2>Lambodaraya <em>Namaste</em></h2>
+        <p>A collection of rare kritis on Lord Ganesha, released in 2007.</p>
+      </div>
+    </div></section>
+</div>
+
+<!-- Years -->
+<section class="years" id="years" data-nav="#years">
+  <div class="wrap">
+    <p class="over">Timeline</p>
+    <h2>Career <em>milestones</em></h2>
+    <div class="lace" id="lace">
+      <svg id="laceSvg" aria-hidden="true"><path class="lace-bg"/><path class="lace-fg"/></svg>
+      <ol>
+        <li><div><b>1987</b><p>Completes a four-year diploma in tool and die making.</p></div></li>
+        <li><div><b>1993</b><p>Performs at a youth music festival in Sagar, Madhya Pradesh. A photograph of the concert is published in Taranga magazine.</p></div><img src="assets/y-1993.webp" width="448" height="328" loading="lazy" alt="Clipping from Taranga magazine, 25 April 1993"></li>
+        <li><div><b>1994</b><p>Secures third place in Karnataka in the K.S.E.E.B. Vidwath examination in mridangam.</p></div></li>
+        <li><div><b>1999</b><p>Joins the Song and Drama Division, Ministry of Information and Broadcasting, as a ghatam artist, serving until 2001.</p></div></li>
+        <li><div><b>2000</b><p>Performs at the Brahmotsava in Tirupati. Appointed as an examiner in percussion for K.S.E.E.B.</p></div><img src="assets/y-2000.webp" width="1100" height="690" loading="lazy" alt="On stage in Tirupati with flute and violin"></li>
+        <li><div><b>2001</b><p>Begins a nine-year tenure as mridangam teacher at National Hill View Public School.</p></div><img src="assets/y-2001b.webp" width="1100" height="701" loading="lazy" alt="A mridangam lesson in the courtyard of National Hill View Public School"></li>
+        <li><div><b>2002</b><p>Founds Gurusmruthi Kala Kendra. Performs at the golden jubilee of Sri Ayyanar College of Music.</p></div><img src="assets/y-2002.webp" width="1100" height="627" loading="lazy" alt="Golden jubilee concert of Sri Ayyanar College of Music"></li>
+        <li><div><b>2003</b><p>Receives a grade from All India Radio in ghatam.</p></div></li>
+        <li><div><b>2004</b><p>Awarded the Junior Fellowship for research on the construction of the ghatam.</p></div></li>
+        <li><div><b>2005</b><p>Performs at the BTM Cultural Academy in its fourteenth year.</p></div><img src="assets/y-2005.webp" width="1100" height="569" loading="lazy" alt="Concert at BTM Cultural Academy, 2005"></li>
+        <li><div><b>2007</b><p>Releases the album Lambodaraya Namaste.</p></div></li>
+        <li><div><b>2009</b><p>Gurusmruthi Kala Kendra is formally registered, and its annual Mahotsava is inaugurated.</p></div></li>
+        <li><div><b>2010</b><p>Upgraded to B-High grade in mridangam by All India Radio. Performs at the Indian Cultural Centre, Kuala Lumpur.</p></div></li>
+        <li><div><b>2013</b><p>The Indian Council for Cultural Relations presents the Laya Sourabha ensemble at Yavanika, Bengaluru.</p></div></li>
+        <li><div><b>2014</b><p>Publishes the textbook Laya Sourabha. Performs again at the BTM Cultural Academy, where <a href="#watch">the percussion solo featured on this page</a> was recorded.</p></div><img src="assets/y-2014.webp" width="1200" height="707" loading="lazy" alt="On the BTM Cultural Academy stage, 26 October 2014"></li>
+        <li><div><b>2019</b><p>Performs and teaches in Dallas with Suswara Academy of Music.</p></div><img src="assets/y-2019.webp" width="1200" height="1013" loading="lazy" alt="Being thanked on stage in Dallas, 2019"></li>
+        <li><div><b>2020</b><p>Laya Sourabha is made available as a free download.</p></div></li>
+        <li><div><b>2021</b><p>Performs at the 78th Datta Jayanti festival, Bengaluru.</p></div><img src="assets/y-2021.webp" width="1300" height="674" loading="lazy" alt="Datta Jayanti concert, December 2021"></li>
+        <li><div><b>2022</b><p>Presents a lecture demonstration on the teaching of percussion at the Bangalore Gayana Samaja’s 52nd Music Conference.</p></div></li>
+        <li><div><b>2023</b><p>Directs Laya Sammilana at the 53rd Music Conference of the Bangalore Gayana Samaja.</p></div></li>
+        <li><div><b>2026</b><p>Completes sixty years of age. The school holds its eighteenth Mahotsava.</p></div></li>
       </ol>
     </div>
-    <p class="small">Adi tala is counted on the hand: a clap and three fingers, then a clap and a wave, twice. These sounds are synthesised in your browser. For the real ensemble, <a href="#watch">watch a performance</a>.</p>
+  </div>
+</section>
+
+<!-- Honours -->
+<section class="honours sand" id="honours" data-nav="#years">
+  <div class="wrap">
+    <p class="over">Recognition</p>
+    <h2>Awards <em>and honours</em></h2>
+    <div class="hon">
+      <div class="hon-pics" id="honPics" aria-live="polite"></div>
+      <ul class="hon-list" id="honList"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery" id="gallery" data-nav="#years">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="over">Gallery</p>
+      <h2>Concerts <em>and students</em></h2>
+    </div>
+    <ul class="mosaic" id="mosaic"></ul>
+    <p class="actions"><button class="btn" id="allPhotos">View all photographs</button></p>
+  </div>
+</section>
+
+<!-- School -->
+<section class="school" id="school" aria-labelledby="schoolH">
+  <div class="wrap">
+    <p class="over">The school</p>
+    <h2 id="schoolH">Gurusmruthi <em>Kala Kendra</em></h2>
+    <div class="school-row">
+      <img src="assets/g-2015.webp" width="1600" height="967" loading="lazy" alt="Vidwan P. Sreenivas Murthy, at left, playing with his students at the school’s 7th Music and Aradhana Mahotsava, 2015">
+      <div class="school-text">
+        <p>Gurusmruthi Kala Kendra was founded by Vidwan Sreenivas Murthy in 2002. He directs the school together with his wife, the violinist Vidushi Savithri Sreenivas.</p>
+        <p>The school offers training in percussion, violin, flute and vocal music, and prepares students for government music examinations and for concert performance.</p>
+        <p>The annual Music and Aradhana Mahotsava features performances by students and honours senior musicians. Since 2015, the parents of students have also been honoured. The eighteenth Mahotsava was held in 2026.</p>
+        <p><a href="https://www.gurusmruthi.com/">Visit the school’s website</a></p>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- Teaching -->
-<section class="teaching edge" id="teaching">
+<section class="teaching sand" id="teaching" data-nav="#learn">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Every student starts with four strokes</h2>
-      <p>Tha and thom on the left head, dhi and nam on the right. Learn them slowly, then at double speed, then double again. Try it here.</p>
+      <p class="over">A first lesson</p>
+      <h2>The four <em>fundamental strokes</em></h2>
+      <p>Training on the mridangam begins with four strokes: tha and thom on the left head, and dhi and nam on the right. Students practise them in three speeds, each twice as fast as the one before.</p>
     </div>
 
     <div class="lesson">
-      <figure class="head"><canvas id="headL" width="720" height="720" role="img" aria-label="Left head of the mridangam"></canvas><figcaption>Thoppi, the left head. Low and round.</figcaption></figure>
+      <figure class="head"><canvas id="headL" width="720" height="720" role="img" aria-label="Left head of the mridangam"></canvas><figcaption>Thoppi, the left head, which produces the bass tone.</figcaption></figure>
       <div class="strokes" id="strokes">
         <button data-s="tha"><span>tha</span><kbd>A</kbd></button>
         <button data-s="dhi"><span>dhi</span><kbd>S</kbd></button>
         <button data-s="thom"><span>thom</span><kbd>D</kbd></button>
         <button data-s="nam"><span>nam</span><kbd>F</kbd></button>
       </div>
-      <figure class="head"><canvas id="headR" width="720" height="720" role="img" aria-label="Right head of the mridangam, with its black patch"></canvas><figcaption>Valanthalai, the right head. The black patch gives it a true pitch.</figcaption></figure>
+      <figure class="head"><canvas id="headR" width="720" height="720" role="img" aria-label="Right head of the mridangam, with its black patch"></canvas><figcaption>Valanthalai, the right head, tuned to pitch by its black patch.</figcaption></figure>
     </div>
 
     <div class="demo">
@@ -162,140 +310,17 @@
         <label><input type="radio" name="speed" value="4"><span>Third</span></label>
       </fieldset>
     </div>
-
-    <div class="school">
-      <h3>Gurusmruthi Kala Kendra</h3>
-      <div>
-        <p>Students train here in percussion, violin, flute and vocal music, both for the government music examinations and for the stage.</p>
-        <p>Every year the school holds its Music and Aradhana Mahotsava, where students perform, senior musicians are honoured and, since 2015, so are the students’ parents. The eighteenth was held in 2026.</p>
-        <p><a href="https://www.gurusmruthi.com/">Visit the school’s website</a></p>
-      </div>
-    </div>
   </div>
-</section>
-
-<!-- Work -->
-<section class="work edge" id="work">
-  <div class="wrap">
-    <h2 class="visually-hidden">Work</h2>
-
-    <article class="book">
-      <div class="covers" id="covers">
-        <img class="kn" src="assets/book-kn.webp" width="141" height="200" loading="lazy" alt="Cover of the Kannada edition of Laya Sourabha">
-        <img class="en" src="assets/book-en.webp" width="575" height="744" loading="lazy" alt="Cover of the English edition of Laya Sourabha, showing Nandi playing the mridangam with five students seated around">
-      </div>
-      <div>
-        <h3>Laya Sourabha, the textbook</h3>
-        <p>His method, written down. First printed in 2014 in English and Kannada, it takes a student from the first strokes through the K.S.E.E.B. percussion syllabus. In 2020 he let Sangeeta Bharati publish it online, free for anyone to learn from.</p>
-        <p class="actions"><a class="btn" href="https://sangeetabharati.org/download/laya-sourabha-english/">Get the English edition</a><a class="btn alt" href="https://sangeetabharati.org/download/laya-sourabha-kannada/">Get the Kannada edition</a></p>
-      </div>
-    </article>
-
-    <article class="research">
-      <div>
-        <h3>Making a better ghatam</h3>
-        <p>A ghatam is fired clay. It cracks, it drifts with the weather, and no two are quite alike. From 2004 to 2006, on a Junior Fellowship from the Ministry of Culture, he studied how the instrument is made and how to make it more dependable.</p>
-      </div>
-      <div class="pot-fig">
-        <svg viewBox="0 0 520 440" aria-hidden="true" id="potFig">
-          <path class="pot-back" d="M196 62C196 48 324 48 324 62C324 74 318 84 312 92C402 118 452 186 452 262C452 352 372 412 260 412C148 412 68 352 68 262C68 186 118 118 208 92C202 84 196 74 196 62Z"/>
-          <path class="pot-shade" d="M312 92C402 118 452 186 452 262C452 352 372 412 260 412C350 380 392 320 388 250C384 176 350 122 300 94Z"/>
-          <ellipse class="pot-mouth" cx="260" cy="60" rx="52" ry="9"/>
-          <g class="pot-rings"><path d="M112 176C190 206 330 206 408 176"/><path d="M76 236C170 274 350 274 444 236"/><path d="M76 296C170 334 350 334 444 296"/><path d="M116 352C200 384 320 384 404 352"/></g>
-        </svg>
-        <ul>
-          <li><b>Tone</b> with a clear, even quality</li>
-          <li><b>Stability</b> under playing</li>
-          <li><b>Weather</b> that no longer shifts the sound</li>
-          <li><b>Shape and shruti</b> the same from pot to pot</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="album">
-      <p class="album-kn" lang="kn" aria-hidden="true">ಲಂಬೋದರಾಯ ನಮಸ್ತೇ</p>
-      <div>
-        <h3>Lambodaraya Namaste</h3>
-        <p>An album of rare kritis on Ganesha, released in 2007.</p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- Years -->
-<section class="years" id="years">
-  <div class="wrap">
-    <h2>The years so far</h2>
-    <div class="lace" id="lace">
-      <svg id="laceSvg" aria-hidden="true"><path class="lace-bg"/><path class="lace-fg"/></svg>
-      <ol>
-        <li><div><b>1987</b><p>Earns a diploma in tool and die making after four years of study.</p></div></li>
-        <li><div><b>1993</b><p>Plays at a youth music festival in Sagar, Madhya Pradesh. Taranga magazine prints the photograph.</p></div><img src="assets/y-1993.webp" width="448" height="328" loading="lazy" alt="Clipping from Taranga magazine, 25 April 1993"></li>
-        <li><div><b>1994</b><p>Places third in Karnataka in the K.S.E.E.B. Vidwath examination in mridangam.</p></div></li>
-        <li><div><b>1999</b><p>Joins the Song and Drama Division, Ministry of Information and Broadcasting, as a ghatam artist, until 2001.</p></div></li>
-        <li><div><b>2000</b><p>Plays at the Brahmotsava in Tirupati, and begins examining percussion students for K.S.E.E.B.</p></div><img src="assets/y-2000.webp" width="1100" height="690" loading="lazy" alt="On stage in Tirupati with flute and violin"></li>
-        <li><div><b>2001</b><p>Starts teaching mridangam at National Hill View Public School, where he stays for nine years.</p></div><img src="assets/y-2001b.webp" width="1100" height="701" loading="lazy" alt="A mridangam lesson in the courtyard of National Hill View Public School"></li>
-        <li><div><b>2002</b><p>Founds Gurusmruthi Kala Kendra. Plays at the golden jubilee of Sri Ayyanar College of Music.</p></div><img src="assets/y-2002.webp" width="1100" height="627" loading="lazy" alt="Golden jubilee concert of Sri Ayyanar College of Music"></li>
-        <li><div><b>2003</b><p>All India Radio grades him in ghatam as well.</p></div></li>
-        <li><div><b>2004</b><p>Receives the Junior Fellowship for research on ghatam making.</p></div></li>
-        <li><div><b>2005</b><p>Performs in the BTM Cultural Academy’s fourteenth year.</p></div><img src="assets/y-2005.webp" width="1100" height="569" loading="lazy" alt="Concert at BTM Cultural Academy, 2005"></li>
-        <li><div><b>2007</b><p>Releases Lambodaraya Namaste.</p></div></li>
-        <li><div><b>2009</b><p>The school is formally registered and the annual Mahotsava begins.</p></div></li>
-        <li><div><b>2010</b><p>All India Radio raises him to B-High in mridangam. Plays at the Indian Cultural Centre, Kuala Lumpur.</p></div></li>
-        <li><div><b>2013</b><p>The Indian Council for Cultural Relations presents the Laya Sourabha ensemble at Yavanika, Bengaluru.</p></div></li>
-        <li><div><b>2014</b><p>Publishes Laya Sourabha, the textbook. Returns to the BTM Cultural Academy, where the solo you can <a href="#watch">watch below</a> was filmed.</p></div><img src="assets/y-2014.webp" width="1200" height="707" loading="lazy" alt="On the BTM Cultural Academy stage, 26 October 2014"></li>
-        <li><div><b>2019</b><p>Travels to Dallas to play and teach with Suswara Academy of Music.</p></div><img src="assets/y-2019.webp" width="1200" height="1013" loading="lazy" alt="Being thanked on stage in Dallas, 2019"></li>
-        <li><div><b>2020</b><p>The textbook becomes free to download.</p></div></li>
-        <li><div><b>2021</b><p>Plays at the 78th Datta Jayanti festival, Bengaluru.</p></div><img src="assets/y-2021.webp" width="1300" height="674" loading="lazy" alt="Datta Jayanti concert, December 2021"></li>
-        <li><div><b>2022</b><p>Gives a lecture demonstration on teaching percussion at the Bangalore Gayana Samaja’s 52nd Music Conference.</p></div></li>
-        <li><div><b>2023</b><p>Directs Laya Sammilana at the Samaja’s 53rd conference.</p></div></li>
-        <li><div><b>2026</b><p>Turns sixty, in the year of the school’s eighteenth Mahotsava.</p></div></li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<!-- Honours -->
-<section class="honours edge" id="honours">
-  <div class="wrap">
-    <h2>Honours</h2>
-    <div class="hon">
-      <div class="hon-pics" id="honPics" aria-live="polite"></div>
-      <ul class="hon-list" id="honList"></ul>
-    </div>
-  </div>
-</section>
-
-<!-- Watch -->
-<section class="watch edge" id="watch">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Watch and listen</h2>
-      <p>Start with the closing minutes of a percussion solo from 2014. Then the Laya Sourabha ensemble under his direction, and a lecture demonstration on how he teaches.</p>
-    </div>
-    <div class="cinema">
-      <div class="screen" id="screen"></div>
-      <ul class="programme" id="programme"></ul>
-    </div>
-    <p class="small"><a href="https://www.youtube.com/channel/UCAx8AhwxcWqPXi6u-oD_Z7A">See every recording on the Laya Sourabha YouTube channel</a></p>
-  </div>
-</section>
-
-<!-- Gallery -->
-<section class="gallery" id="gallery">
-  <div class="wrap sec-head">
-    <h2>On stage, and with students</h2>
-    <div class="g-nav"><button id="gPrev" aria-label="Previous photos"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><button id="gNext" aria-label="More photos"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div>
-  </div>
-  <ul class="strip" id="strip" tabindex="0" aria-label="Photo gallery"></ul>
 </section>
 
 <!-- Learn -->
-<section class="learn edge" id="learn">
+<section class="learn" id="learn" data-nav="#learn">
   <div class="wrap">
     <div class="learn-text">
-      <h2>Learn with him</h2>
-      <p>For lessons, workshops, lecture demonstrations or a Laya Sourabha performance, write or call.</p>
+      <p class="over">Contact</p>
+      <h2>Learn <em>with him</em></h2>
+      <p>For enquiries regarding lessons, workshops, lecture demonstrations and performances by Laya Sourabha, please contact Vidwan Sreenivas Murthy by email or telephone.</p>
+      <p class="actions"><a class="btn" href="mailto:mrudangamsrinivas@gmail.com?subject=Enquiry%20about%20lessons">Enquire about lessons</a><a class="btn alt" href="mailto:mrudangamsrinivas@gmail.com?subject=Invitation%20to%20perform">Performance invitations</a></p>
       <p class="contact"><a href="mailto:mrudangamsrinivas@gmail.com">mrudangamsrinivas@gmail.com</a><a href="tel:+919945194569">+91 99451 94569</a></p>
       <address>Gurusmruthi Kala Kendra<br>2835, 5th Main Road, Siddanna Layout<br>Banashankari Stage II, Bengaluru 560070<br><a href="https://www.google.com/maps/search/?api=1&query=Gurusmruthi+Kala+Kendra+Siddanna+Layout+Banashankari+Bengaluru">Open in Maps</a></address>
     </div>
@@ -305,12 +330,21 @@
 </main>
 
 <footer>
-  <div class="wrap"><p>Vidwan P. Sreenivas Murthy</p><p><a href="#top">Back to the top</a></p></div>
+  <div class="wrap"><p>Vidwan P. Sreenivas Murthy</p><p><a href="credits.html">Image credits</a></p><p><a href="#top">Back to the top</a></p></div>
 </footer>
 
-<dialog class="lightbox" id="lightbox" aria-label="Photo"><img alt=""><p></p><button class="lb-close" aria-label="Close photo"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></dialog>
+<dialog class="album-all" id="albumAll" aria-labelledby="albumH">
+  <div class="album-bar"><h2 id="albumH">Photographs</h2><button class="lb-btn" id="albumClose" aria-label="Close all photographs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+  <ul class="wall" id="wall"></ul>
+</dialog>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photograph"><img alt=""><p aria-live="polite"></p>
+  <button class="lb-btn lb-close" aria-label="Close photograph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button class="lb-btn lb-prev" aria-label="Previous photograph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button class="lb-btn lb-next" aria-label="Next photograph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+</dialog>
 
 <script src="js/sound.js"></script>
-<script src="js/main.js"></script>
+<script src="js/main.js?v=8"></script>
 </body>
 </html>
